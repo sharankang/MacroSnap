@@ -1,0 +1,25 @@
+# MacroSnap — Python dependencies
+# Install: pip install -r requirements.txt
+
+# ── Core CV + ML ──────────────────────────────────────────────────────────────
+torch>=2.1.0
+torchvision>=0.16.0
+ultralytics>=8.2.0        # YOLOv8 / YOLOv8-seg
+opencv-python-headless>=4.8.0   # use headless for server/Streamlit deploy
+Pillow>=10.0.0
+numpy>=1.24.0,<2.0.0      # numpy 2.x breaks some torch extensions
+
+# ── App ───────────────────────────────────────────────────────────────────────
+streamlit>=1.33.0
+
+# ── Networking (USDA API fallback) ────────────────────────────────────────────
+requests>=2.31.0
+
+# ── Training utilities ────────────────────────────────────────────────────────
+datasets>=2.18.0           # HuggingFace Food-101 download
+tqdm>=4.66.0
+matplotlib>=3.7.0
+
+# ── Optional: Groq LLM & Vision ──────────────────────────────────────────────
+groq>=0.5.0
+pytesseract>=0.3.10python-dotenv>=1.0.0
